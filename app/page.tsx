@@ -27,7 +27,7 @@ export default function HomePage() {
       <div className="mx-auto max-w-6xl px-6">
         <header className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-700 py-6">
           <Link href="/" className="flex items-center gap-3 no-underline">
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-700">
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-800">
               <svg
                 width="24"
                 height="24"
@@ -59,7 +59,7 @@ export default function HomePage() {
 
             <Link
               href="/register"
-              className="rounded-xl bg-blue-700 px-4 py-2.5 font-semibold text-white no-underline hover:bg-blue-800"
+              className="rounded-xl bg-blue-800 px-4 py-2.5 font-semibold text-white no-underline hover:bg-blue-800"
             >
               Get started
             </Link>
@@ -84,7 +84,7 @@ export default function HomePage() {
           <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
             <Link
               href="/register"
-              className="rounded-xl bg-blue-700 px-8 py-4 font-semibold text-white no-underline transition-colors hover:bg-blue-800"
+              className="rounded-xl bg-blue-800 px-8 py-4 font-semibold text-white no-underline transition-colors hover:bg-blue-800"
             >
               Start planning
             </Link>
