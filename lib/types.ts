@@ -1,4 +1,3 @@
-
 export interface User {
   id: string;
   email: string;
@@ -13,24 +12,19 @@ export interface Category {
   created_at: string;
 }
 
+/** MVP stores full timestamps; recurrence is a future extension. */
 export interface ScheduleBlock {
   id: string;
   user_id: string;
   category_id: string | null;
   title: string;
   description: string | null;
-  date: string;
   start_time: string;
   end_time: string;
-  recurrence_rule_id: string | null;
   created_at: string;
-  updated_at: string;
 }
 
-export type RecurrenceFrequency =
-  | "daily"
-  | "weekly"
-  | "monthly";
+export type RecurrenceFrequency = "daily" | "weekly" | "monthly";
 
 export interface RecurrenceRule {
   id: string;
