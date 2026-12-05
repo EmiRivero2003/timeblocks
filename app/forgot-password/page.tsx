@@ -45,7 +45,7 @@ export default function ForgotPasswordPage() {
             <button
               type="submit"
               disabled={pending}
-              className="w-full rounded-lg bg-blue-700 p-3 font-semibold text-white hover:bg-blue-800 disabled:opacity-50"
+              className="w-full rounded-lg bg-blue-800 p-3 font-semibold text-white hover:bg-blue-800 disabled:opacity-50"
             >
               {pending ? "Sending..." : "Send reset link"}
             </button>

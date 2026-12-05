@@ -70,7 +70,7 @@ export function Navbar() {
           href="/dashboard"
           className="flex items-center gap-3 no-underline"
         >
-          <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-700 text-white">
+          <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-800 text-white">
             <NavIcon name="calendar" />
           </span>
 
@@ -108,7 +108,7 @@ export function Navbar() {
               aria-current={isActive ? "page" : undefined}
               className={`flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold no-underline transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 ${
                 isActive
-                  ? "bg-blue-700 text-white"
+                  ? "bg-blue-800 text-white"
                   : "bg-slate-800 text-slate-200 hover:bg-slate-700 hover:text-white"
               }`}
             >

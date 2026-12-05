@@ -128,7 +128,7 @@ export default function TimeblocksDashboard() {
               <div className="mt-6 flex flex-col gap-3 border-t border-slate-700 pt-5 sm:flex-row">
                 <Link
                   href="/calendar"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-700 px-5 py-3 text-sm font-semibold text-white no-underline transition-colors hover:bg-blue-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-800 px-5 py-3 text-sm font-semibold text-white no-underline transition-colors hover:bg-blue-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
